@@ -1,0 +1,7 @@
+# biodata.py
+# Tugas 1: menampilkan biodata, satu keterangan per basis
+
+print("Nama : Ihsan Rahman")
+print("Nim  : 26012063")
+print("Kelas: 26M13")
+print("Hobi : Menggambar")
